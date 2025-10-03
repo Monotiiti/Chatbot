@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5e975742-4dad-4617-b9f6-2c3180c95baa",
+    "data": [
+      {
+        "text": "Alcaldía",
+        "meta": "@AlcaldiaNeiva",
+        "alias": "alcaldianeiva",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "9dd87259-8710-4f9b-9f86-6d0464e29792",
+    "data": [
+      {
+        "text": "Gobierno",
+        "meta": "@AlcaldiaNeiva",
+        "alias": "alcaldianeiva",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2010122-9983-4ed9-9251-9504f0fc9e6b",
+    "data": [
+      {
+        "text": "Alcaldia de Neiva",
+        "meta": "@AlcaldiaNeiva",
+        "alias": "alcaldianeiva",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7df8429c-1779-4862-afb3-39299ed580ff",
+    "data": [
+      {
+        "text": "Alcaldia",
+        "meta": "@AlcaldiaNeiva",
+        "alias": "alcaldianeiva",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "c43ef36f-9e8c-439e-88f8-8453e779c6a8",
+  "name": "Si",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Si los datos son correctos. Escriba una de las siguientes opciones de acuerdo a su necesidad para agendar una cita. \n-Alcaldia de Neiva\n\n-Unidad de Victimas ( UARIV )"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

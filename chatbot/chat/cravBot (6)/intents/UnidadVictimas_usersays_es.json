@@ -1,0 +1,77 @@
+[
+  {
+    "id": "80870a0b-1905-49d1-9ea3-1773ad1e379c",
+    "data": [
+      {
+        "text": "unidad",
+        "meta": "@UnidadDeVictimas",
+        "alias": "unidaddevictimas",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3f94fcd4-e3b0-4088-9396-62e7c1b4307e",
+    "data": [
+      {
+        "text": "UARIV",
+        "meta": "@UnidadDeVictimas",
+        "alias": "unidaddevictimas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d2807841-3757-48d6-bb72-56eb8a65cf48",
+    "data": [
+      {
+        "text": "victima",
+        "meta": "@UnidadDeVictimas",
+        "alias": "unidaddevictimas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "77d9284c-f383-4336-9228-a774bfd0f1b6",
+    "data": [
+      {
+        "text": "Victimas",
+        "meta": "@UnidadDeVictimas",
+        "alias": "unidaddevictimas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "45116510-4c30-4bf1-8b09-09454cbef2af",
+    "data": [
+      {
+        "text": "Unidad de Victimas",
+        "meta": "@UnidadDeVictimas",
+        "alias": "unidaddevictimas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "id": "759978d3-cac1-4cc8-a879-c9b5d2570766",
+  "name": "nombre",
+  "auto": true,
+  "contexts": [
+    "Agendar"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "nombre",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "03f284c5-b652-44eb-967a-2b6246799255",
+          "name": "person",
+          "required": true,
+          "dataType": "@sys.person",
+          "value": "$person",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "Por favor ingrese su nombre completo"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Por favor, Digite su Numero de identificacion :"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

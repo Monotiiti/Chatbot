@@ -1,0 +1,62 @@
+{
+  "id": "dbe8c547-622c-422c-a4e8-e6811dcfe43a",
+  "name": "tomadeclaracion",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 1
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "5706de70-4ad6-4ea0-903b-115103195f9d",
+          "name": "unit-length-name",
+          "required": false,
+          "dataType": "@sys.unit-length-name",
+          "value": "$unit-length-name",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Alcaldia De Neiva ( Toma de declaracion)\nEscriba una de las siguientes opciones:\n\n-Agendar Cita\n\n-Volver atras\n\n-Regresar al Menu Principal"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

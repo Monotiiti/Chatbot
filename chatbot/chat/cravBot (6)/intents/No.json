@@ -1,0 +1,44 @@
+{
+  "id": "44db1441-266e-4785-b6c9-64b8237ab9b6",
+  "name": "No",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

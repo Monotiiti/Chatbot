@@ -1,0 +1,28 @@
+[
+  {
+    "id": "e07a451e-adbc-402c-8e21-565ac1e02fa7",
+    "data": [
+      {
+        "text": "6.Consulta Psicosocial",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "966386d9-d874-43b9-8cfb-538f0b379b79",
+    "data": [
+      {
+        "text": "Consulta Psicosocial",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "2ec0a582-a53b-46f5-8395-af0ca7c180bf",
+  "name": "ConsultaPsicosocial",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        },
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Alcaldia De Neiva ( Consulta Psicosocial\u2028)\n\nEscriba una de las siguientes opciones:\n\n-Agendar Cita\n\n-Volver atras\n\n-Regresar al Menu Principal"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

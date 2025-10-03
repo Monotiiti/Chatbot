@@ -1,0 +1,155 @@
+[
+  {
+    "id": "44c5f48c-dda9-48de-be74-cac28eb03c63",
+    "data": [
+      {
+        "text": "declaración",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "6d380b43-7184-4964-a327-d34224083ea6",
+    "data": [
+      {
+        "text": "Iniciar declaración",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "05c4afa5-6040-4e7e-9dfb-37662adc314c",
+    "data": [
+      {
+        "text": "Iniciar trámite declaración víctima",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "ceb1ae73-d099-43a3-88ca-496f0ac0eb5a",
+    "data": [
+      {
+        "text": "Deseo declarar ",
+        "userDefined": false
+      },
+      {
+        "text": "mi",
+        "meta": "@sys.unit-length-name",
+        "alias": "unit-length-name",
+        "userDefined": false
+      },
+      {
+        "text": " situación",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e6421708-b646-449e-a6cd-39d6898b7426",
+    "data": [
+      {
+        "text": "Quiero iniciar el proceso de declaración",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "a01a441e-21a6-4653-930a-9d92bb77991b",
+    "data": [
+      {
+        "text": "declaracion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "a40725f2-1d1a-4f37-98e7-9bca71f81057",
+    "data": [
+      {
+        "text": "iniciar porceso",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3a4e7ba5-f3cb-4db3-81a2-5d5083306aea",
+    "data": [
+      {
+        "text": "Iniciar proceso de declaración",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "4dcb8844-f038-4bc9-a2d7-8b5368504872",
+    "data": [
+      {
+        "text": "1. toma de declaracion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "ee665776-ba1a-4bf7-9cd4-ebe0b85876cf",
+    "data": [
+      {
+        "text": "toma de declaracion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "9d81d835-749b-4041-af73-4a4750e67618",
+    "data": [
+      {
+        "text": "toma declaracion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

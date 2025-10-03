@@ -1,0 +1,80 @@
+[
+  {
+    "id": "58c75e9e-b780-47b0-b3ab-e19db6ba7e97",
+    "data": [
+      {
+        "text": "Retroceder",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "5ae12b64-f4cd-40e2-b787-d6a79313e2ad",
+    "data": [
+      {
+        "text": "Paso anterior",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "9f7f7424-053b-485d-abac-940864aa8d73",
+    "data": [
+      {
+        "text": "Volver",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "481c7b90-6a83-4f44-b059-03eab33ae47b",
+    "data": [
+      {
+        "text": "Regresar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "dcd3e7e5-24df-4d98-a7e2-cf28aefbfe0d",
+    "data": [
+      {
+        "text": "Atrás",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d5f36b5d-23e3-4ff1-9be0-e03a3f9fb8c4",
+    "data": [
+      {
+        "text": "Volver atrás",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "id": "7820e66c-cf1d-4626-9240-6405e01e0ccf",
+  "name": "Alcaldia",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "alcaldia",
+          "lifespan": 5
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "e07530a5-4016-49a4-9061-db64cc79c0b9",
+          "name": "alcaldianeiva",
+          "required": false,
+          "dataType": "@AlcaldiaNeiva",
+          "value": "$alcaldianeiva",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "ALCALDIA DE NEIVA\n Escriba  alguna de las siguientes opciones:\n\n-Iniciar proceso de declaración\n\n-Ayuda Humanitaria\n\n-Consulta Juridica\n\n-Consulta Vivanto e informacion general\n\n-Caracterizacion\n\n-Libreta militar\n\n-Consulta Psicosocial\n\n-Otro"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

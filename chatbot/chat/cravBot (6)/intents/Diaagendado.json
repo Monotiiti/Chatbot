@@ -1,0 +1,71 @@
+{
+  "id": "0c42ac25-ec5c-427a-b1b8-6e8f99756058",
+  "name": "Diaagendado",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        },
+        {
+          "name": "diaagendado",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "eebc1819-041c-4e2e-9560-ee3199369e99",
+          "name": "date",
+          "required": true,
+          "dataType": "@sys.date",
+          "value": "$date",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "Por favor escriba el dia al que desea agendar cita"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "\"Ha seleccionado el día $date para su cita.\n A continuación, le mostramos los horarios disponibles para ese día:\n9:00 AM\n11:00 AM\n2:30 PM\n4:00 PM\nPor favor, responda con el número correspondiente al horario que prefiera.\nEstamos aquí para apoyarle. ¡Esperamos su respuesta!"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": true,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

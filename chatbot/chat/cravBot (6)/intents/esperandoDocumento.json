@@ -1,0 +1,54 @@
+{
+  "id": "b95fd41f-a0ef-4c7f-9893-f0a388fd4655",
+  "name": "esperandoDocumento",
+  "auto": true,
+  "contexts": [
+    "esperandodocumento"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "esperandodocumento",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "aea12ef6-ad3f-45b2-92f6-d4d98290f378",
+          "name": "documento",
+          "required": false,
+          "dataType": "@documento",
+          "value": "$documento",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

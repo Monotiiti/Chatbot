@@ -1,0 +1,28 @@
+[
+  {
+    "id": "82240cab-1527-4f81-8c79-ed2e06543a9e",
+    "data": [
+      {
+        "text": "a",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3a036ac2-0682-41a1-9401-e5e15f2e0ae1",
+    "data": [
+      {
+        "text": "Ayuda Humanitaria",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

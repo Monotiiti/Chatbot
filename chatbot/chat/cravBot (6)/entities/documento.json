@@ -1,0 +1,9 @@
+{
+  "id": "614b5bc9-48ff-4eda-8122-ae3979aa61f7",
+  "name": "documento",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": true,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

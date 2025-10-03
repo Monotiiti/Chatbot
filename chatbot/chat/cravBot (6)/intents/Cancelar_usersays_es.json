@@ -1,0 +1,145 @@
+[
+  {
+    "id": "742b2aef-191b-4ac5-9d6c-a6754b14dc2d",
+    "data": [
+      {
+        "text": "no puedo asistir",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d39cbb17-b522-40b2-ba88-0b5183ffdedd",
+    "data": [
+      {
+        "text": "ya no quiero la cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "8a03d05b-deae-472c-a0b1-c49ef46a31f9",
+    "data": [
+      {
+        "text": "borrar cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d2cfd680-cf8f-4866-8555-79d82ee1d719",
+    "data": [
+      {
+        "text": "eliminar cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "6c97a1a7-b0f3-42b3-85a0-317561743255",
+    "data": [
+      {
+        "text": "eliminar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7efaae94-6eaa-46be-82bf-d553068898d2",
+    "data": [
+      {
+        "text": "anular cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "bc997ff2-3612-4513-8791-f69c5e3ff04b",
+    "data": [
+      {
+        "text": "cancelación",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "fa7224ce-bbe8-4a56-ae57-19d9057eb66b",
+    "data": [
+      {
+        "text": "anular",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "50980737-a709-4ccb-b8cd-0545569db6bb",
+    "data": [
+      {
+        "text": "quiero cancelar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e04a5b43-8f66-43e6-8bf2-4bb36630956f",
+    "data": [
+      {
+        "text": "cancelar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c5267c3b-157b-4064-9af9-0496e2e4cf08",
+    "data": [
+      {
+        "text": "Cancelar cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

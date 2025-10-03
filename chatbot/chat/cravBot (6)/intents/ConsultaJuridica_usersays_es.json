@@ -1,0 +1,28 @@
+[
+  {
+    "id": "18197fa0-5b0d-485c-bebd-8c0f372ae47e",
+    "data": [
+      {
+        "text": "2.Consulta Juridica",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "f0670da6-ac1c-4770-a17d-ba76c57cb388",
+    "data": [
+      {
+        "text": "consulta juridica",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 2,
+    "lang": "es",
+    "updated": 0
+  }
+]

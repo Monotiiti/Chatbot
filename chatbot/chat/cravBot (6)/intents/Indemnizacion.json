@@ -1,0 +1,47 @@
+{
+  "id": "215a5e26-14e7-4176-9934-c2ac64900503",
+  "name": "Indemnizacion",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 1
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Unidad De Victimas ( Indemnizacion )\n\nEscriba una de las siguientes opciones:\n\n-Agendar Cita\n\n-Volver atras\n\n-Regresar al Menu Principal"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

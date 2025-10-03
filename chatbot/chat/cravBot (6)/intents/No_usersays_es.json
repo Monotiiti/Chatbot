@@ -1,0 +1,119 @@
+[
+  {
+    "id": "90414448-0ff3-4840-a29c-45ac20252550",
+    "data": [
+      {
+        "text": "me equivoque",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "00ad15f5-c476-4a8f-89e6-d39d85999b19",
+    "data": [
+      {
+        "text": "malo",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "6371ebfe-b650-44cd-8c63-49d6263c7b39",
+    "data": [
+      {
+        "text": "mal",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7dbe87d9-0df4-4df5-8f78-6e9c45d9b5b2",
+    "data": [
+      {
+        "text": "correccion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "96818063-0e36-46e6-8a37-d9ffa597481f",
+    "data": [
+      {
+        "text": "incorrecto",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "0a772c49-4948-4915-ba62-94b54cb50b2f",
+    "data": [
+      {
+        "text": "Está equivocado",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 2,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d5f4b3be-6065-48e5-8478-2d2700b5d8a9",
+    "data": [
+      {
+        "text": "Están mal",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "79af2d2f-cad4-4e27-adaf-256247e2e090",
+    "data": [
+      {
+        "text": "No es correcto",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "f0e024c0-4862-4b97-b3f0-00518533e301",
+    "data": [
+      {
+        "text": "No",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

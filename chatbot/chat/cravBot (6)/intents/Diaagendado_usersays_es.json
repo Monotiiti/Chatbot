@@ -1,0 +1,77 @@
+[
+  {
+    "id": "f5dc6a07-65a9-4a53-9678-464a92f7e0c1",
+    "data": [
+      {
+        "text": "viernes",
+        "meta": "@sys.date",
+        "alias": "date",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "a6e7945f-7729-4abc-8f29-9029847b16ee",
+    "data": [
+      {
+        "text": "Jueves",
+        "meta": "@sys.date",
+        "alias": "date",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "801dbbd0-9004-4858-b263-7769bf2f836a",
+    "data": [
+      {
+        "text": "Martes",
+        "meta": "@sys.date",
+        "alias": "date",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c5220eee-954d-44a9-844d-c4c836cf04f3",
+    "data": [
+      {
+        "text": "Lunes",
+        "meta": "@sys.date",
+        "alias": "date",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "df1567d0-94f6-4eaf-846d-26ff1c9e8c87",
+    "data": [
+      {
+        "text": "Miercoles",
+        "meta": "@sys.date",
+        "alias": "date",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

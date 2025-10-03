@@ -1,0 +1,9 @@
+{
+  "id": "7bdf2196-7319-43f3-a438-ac4417c40b0a",
+  "name": "UnidadDeVictimas",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

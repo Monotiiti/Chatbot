@@ -1,0 +1,71 @@
+{
+  "id": "fb4f1540-c7ae-4ffe-91a3-25870113cea9",
+  "name": "identificacion",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "nombre"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "nombre",
+          "lifespan": 5
+        },
+        {
+          "name": "identificacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "e48742cd-1827-4dfe-aaee-8dc84011cd31",
+          "name": "documento",
+          "required": true,
+          "dataType": "@documento",
+          "value": "$documento",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "Por Favor, Digite su numero de identificacion :"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Por favor, Digite su numero de celular:"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

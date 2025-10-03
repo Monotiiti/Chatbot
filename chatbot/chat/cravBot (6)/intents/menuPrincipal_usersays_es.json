@@ -1,0 +1,80 @@
+[
+  {
+    "id": "f833542f-ceaa-4c83-8ef5-22c02fb0979d",
+    "data": [
+      {
+        "text": "Volver al inicio",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7b7b614e-316b-48b7-ae52-d6f4090eb74d",
+    "data": [
+      {
+        "text": "Menú inicial",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d1f51917-4908-4cfd-80df-b825be76782f",
+    "data": [
+      {
+        "text": "Menú",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3cee2b9f-cca6-4fdd-9afe-dd1433143168",
+    "data": [
+      {
+        "text": "Inicio",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "5bd4b33e-71ee-4b9c-abc6-f03b06abbd17",
+    "data": [
+      {
+        "text": "Volver al menú",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2dae635-9cf7-4d86-acdb-b57c05845101",
+    "data": [
+      {
+        "text": "Menú principal",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

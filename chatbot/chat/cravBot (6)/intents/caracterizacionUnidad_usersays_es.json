@@ -1,0 +1,28 @@
+[
+  {
+    "id": "e3e54bf3-58c6-41cb-8dca-af179388ceb4",
+    "data": [
+      {
+        "text": "caracterización",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "44e9849a-f53d-4e04-b22a-a99dceaad088",
+    "data": [
+      {
+        "text": "Caracterizacion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

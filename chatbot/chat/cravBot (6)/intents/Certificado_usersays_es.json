@@ -1,0 +1,28 @@
+[
+  {
+    "id": "862eb404-8011-4f29-9805-a90a73a0364b",
+    "data": [
+      {
+        "text": "Certificado de victima",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "59d0658e-9c26-43e0-bb85-33871ad99afc",
+    "data": [
+      {
+        "text": "Certificado de Victima del conflicto",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

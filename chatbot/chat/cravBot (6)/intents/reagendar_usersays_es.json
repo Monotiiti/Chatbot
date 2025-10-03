@@ -1,0 +1,93 @@
+[
+  {
+    "id": "28a86598-be89-40f3-a6ae-9e396869bf0d",
+    "data": [
+      {
+        "text": "Cambiar horario de mi cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "d4015499-46c5-489b-82c9-caa8edc22116",
+    "data": [
+      {
+        "text": "Mover mi cita a otro día",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "0ab64591-95d8-47a0-8ed7-0475dceade7b",
+    "data": [
+      {
+        "text": "Modificar mi cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "be50e22f-c170-4c5a-b923-19d6f6d2da5b",
+    "data": [
+      {
+        "text": "Cambiar fecha de cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "b0c223fa-1d44-41d3-ab7f-0871bc2a76fb",
+    "data": [
+      {
+        "text": "Quiero reagendar mi cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "18c76b6e-fa66-4a97-837e-f50954cde3e0",
+    "data": [
+      {
+        "text": "reagendar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "7aa7c76b-c279-439b-a1fa-a671abeca7bb",
+    "data": [
+      {
+        "text": "Reagendar cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

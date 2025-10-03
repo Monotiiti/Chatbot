@@ -1,0 +1,28 @@
+[
+  {
+    "id": "0d096581-3a4b-4b6a-ab88-8f81a3518492",
+    "data": [
+      {
+        "text": "5.Libreta Militar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c99e9429-4c7b-41c6-aaf0-5de1c69b00dc",
+    "data": [
+      {
+        "text": "Libreta Militar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "es",
+    "updated": 0
+  }
+]

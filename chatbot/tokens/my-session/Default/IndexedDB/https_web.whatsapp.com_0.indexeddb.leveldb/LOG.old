@@ -1,0 +1,23 @@
+2025/05/30-01:19:54.651 3380 Reusing MANIFEST C:\Users\Naive\OneDrive\Escritorio\cravbot\chatbot\tokens\my-session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/05/30-01:19:54.653 3380 Recovering log #266
+2025/05/30-01:19:54.657 3380 Reusing old log C:\Users\Naive\OneDrive\Escritorio\cravbot\chatbot\tokens\my-session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000266.log 
+2025/05/30-01:19:56.524 2b1c Level-0 table #276: started
+2025/05/30-01:19:56.537 2b1c Level-0 table #276: 108137 bytes OK
+2025/05/30-01:19:56.542 2b1c Delete type=0 #266
+2025/05/30-01:19:56.544 36f4 Manual compaction at level-0 from '\x00)\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00*\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/05/30-01:19:59.585 3d48 Compacting 1@1 + 6@2 files
+2025/05/30-01:19:59.765 3d48 Generated table #277@1: 56216 keys, 2239820 bytes
+2025/05/30-01:19:59.864 3d48 Generated table #278@1: 13739 keys, 2173204 bytes
+2025/05/30-01:19:59.956 3d48 Generated table #279@1: 18426 keys, 2166250 bytes
+2025/05/30-01:20:00.136 3d48 Generated table #280@1: 101815 keys, 2250100 bytes
+2025/05/30-01:20:00.346 3d48 Generated table #281@1: 114985 keys, 2266985 bytes
+2025/05/30-01:20:00.354 3d48 Generated table #282@1: 1875 keys, 37325 bytes
+2025/05/30-01:20:00.355 3d48 Compacted 1@1 + 6@2 files => 11133684 bytes
+2025/05/30-01:20:00.358 3d48 compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/05/30-01:20:00.358 3d48 Delete type=2 #268
+2025/05/30-01:20:00.359 3d48 Delete type=2 #269
+2025/05/30-01:20:00.359 3d48 Delete type=2 #270
+2025/05/30-01:20:00.359 3d48 Delete type=2 #271
+2025/05/30-01:20:00.359 3d48 Delete type=2 #272
+2025/05/30-01:20:00.359 3d48 Delete type=2 #273
+2025/05/30-01:20:00.359 3d48 Delete type=2 #276

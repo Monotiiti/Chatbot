@@ -1,0 +1,41 @@
+[
+  {
+    "id": "174f5b09-7178-420b-b9b5-69cdb0d18d8f",
+    "data": [
+      {
+        "text": "caracterización",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e66f55a6-fb02-410f-a7ec-29cf9c22900b",
+    "data": [
+      {
+        "text": "4.Caracterizacion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "8d41e78f-6827-4f26-99ed-5697be14d3fd",
+    "data": [
+      {
+        "text": "Caracterizacion",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

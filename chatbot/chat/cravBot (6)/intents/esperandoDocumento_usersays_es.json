@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1a44d8b4-a12b-48f4-8076-1f0c225e0df8",
+    "data": [
+      {
+        "text": "1098765432",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "3ba6df96-7e63-45a5-9ce4-b91f9528cbcc",
+    "data": [
+      {
+        "text": "123456789",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "9b340804-34e9-4ef8-bd80-c8f34cf16f53",
+    "data": [
+      {
+        "text": "987654321",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "22bcb7a4-b972-4b1b-914a-e4b9cd8d7c97",
+    "data": [
+      {
+        "text": "36306484",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e2b0e100-490e-4c25-b4a5-f2d6dda10e3e",
+    "data": [
+      {
+        "text": "1193087758",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "5eb81c0d-b02f-4ede-8cca-6f2557d0ec34",
+    "data": [
+      {
+        "text": "12345678",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "2a05305e-0fb6-4a8c-8fa7-357099bf7861",
+    "data": [
+      {
+        "text": "1234567890",
+        "meta": "@documento",
+        "alias": "documento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

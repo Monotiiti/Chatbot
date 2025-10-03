@@ -1,0 +1,47 @@
+{
+  "id": "7c715db1-1e39-4abe-a703-d91c1a003940",
+  "name": "agendamiento",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Para continuar con el agendamiento de su cita, por favor, indíquenos el día que prefiere.\u2028Puede responder con el día de la semana (por ejemplo: lunes, miércoles, viernes).\nUna vez elija un día, le mostraremos los horarios disponibles para que pueda seleccionar el que más le convenga."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": true,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "012a21f8-9db8-43d9-933a-1ec0bab0f63d",
+  "name": "UnidadVictimas",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Unidadvictimas",
+          "lifespan": 1
+        },
+        {
+          "name": "Agendar",
+          "lifespan": 1
+        },
+        {
+          "name": "confirmacion",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "fc830993-f305-4d24-83f2-963460a4a648",
+          "name": "unidaddevictimas",
+          "required": true,
+          "dataType": "@UnidadDeVictimas",
+          "value": "$unidaddevictimas",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Unidad De Victimas ( UARIV ).\n Escriba  alguna de las siguientes opciones:\n\n-ACTUALIZAR DATOS\n\n-Ayuda Humanitaria\n\n-Certificado De Victima Del Conflicto\n\n-Consulta E Informacion\n\n-Indemnizacion\n\n-Caracterizacion\n\n-Radicar Documentos\n\n-Otro"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

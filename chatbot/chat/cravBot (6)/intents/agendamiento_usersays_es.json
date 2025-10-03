@@ -1,0 +1,28 @@
+[
+  {
+    "id": "04eefae4-5a21-49c9-a4d6-d5497d2c0c92",
+    "data": [
+      {
+        "text": "agendar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "b4145777-bf3a-4d42-95d0-2c0524719183",
+    "data": [
+      {
+        "text": "Agendar Cita",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

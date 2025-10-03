@@ -1,0 +1,62 @@
+[
+  {
+    "id": "4ccc3dd2-a48c-4467-bf64-3f3fd0a4f791",
+    "data": [
+      {
+        "text": "3104352934",
+        "meta": "@sys.phone-number",
+        "alias": "phone-number",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "6ac6daeb-be36-404c-98e6-b9ea6182e7ea",
+    "data": [
+      {
+        "text": "3145634236",
+        "meta": "@sys.phone-number",
+        "alias": "phone-number",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "e8a02217-fd74-48d4-b004-7f77e75109f0",
+    "data": [
+      {
+        "text": "3203322106",
+        "meta": "@sys.phone-number",
+        "alias": "phone-number",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "b299cd85-b00d-47e9-a8e8-882be4ac679c",
+    "data": [
+      {
+        "text": "3184989074",
+        "meta": "@sys.phone-number",
+        "alias": "phone-number",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

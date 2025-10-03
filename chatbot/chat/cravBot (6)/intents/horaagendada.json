@@ -1,0 +1,74 @@
+{
+  "id": "ec0b9bc7-698e-4af1-bc0d-bce9d9d4b336",
+  "name": "horaagendada",
+  "auto": true,
+  "contexts": [
+    "Agendar",
+    "diaagendado",
+    "confirmacion"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "Agendar",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "ff33301c-56e5-422e-9079-bab563609fe7",
+          "name": "date-time",
+          "required": true,
+          "dataType": "@sys.date-time",
+          "value": "$date-time",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "Por favor, Digite la hora que desea agendar su cita :"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "\"¡Su cita está lista! Recuerde: Su cita es el día #diaagendado.date  a las $date-time\n \nLe recomendamos llegar 30 minutos antes para completar el proceso de registro.\n\n📄 Importante: No olvide llevar su cédula de ciudadanía para verificar su identidad."
+          ],
+          "condition": ""
+        },
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Recuerde que si desea cancelar o re agendar su cita lo puede hacer en cualquier momento escribiendo las palabras: “Cancelar Cita” o “Re Agendar Cita”."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": true,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}
